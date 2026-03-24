@@ -28,8 +28,6 @@ Shopco bridges the gap between design and development by converting Figma design
 
 Check out the live demo: [Shopco Demo](https://next-ecommerce-shopco.vercel.app/)
 
-<!-- [![Shopco Screenshot](https://github.com/mohammadoftadeh/repo-assets/blob/main/shopco-cover.png?raw=true)](https://next-ecommerce-shopco.vercel.app/) -->
-
 ## Features
 
 - **Next.js 14**: Server-side rendering (SSR), Static Site Generation (SSG), optimized routing, and API integrations.
@@ -50,7 +48,6 @@ Check out the live demo: [Shopco Demo](https://next-ecommerce-shopco.vercel.app/
 - **Redux** - A state management library used for the shopping cart and global app state.
 - **Framer Motion** - A library for animations and interactions in React.
 - **ShadCN UI** - A collection of beautiful, accessible, and customizable UI components.
-- **Figma** - The design tool used as the source of the project’s layout. The [Figma file](https://www.figma.com/community/file/1273571982885059508/e-commerce-website-template-freebie) designed by [Hamza Naeem](https://www.figma.com/@hamzauix)
 
 ## Installation
 
@@ -59,7 +56,7 @@ To get started with Shopco locally, follow these steps:
 1. **Clone the repository:**
 
    ```bash
-   git clone https://github.com/mohammadoftadeh/next-ecommerce-shopco.git
+   git clone https://github.com/Syed-Ahzam-Imam/ecommerce-shopco.git
    cd next-ecommerce-shopco
    ```
 
@@ -131,7 +128,7 @@ Contributions are welcome! If you'd like to contribute, Please follow these step
 
 ## Issues
 
-Feel free to submit issues for any bugs, feature requests, or general questions related to the project. You can also reach out via [email](mailto:mr.mohammadoftadeh@gmail.com) for support.
+Feel free to submit issues for any bugs, feature requests, or general questions related to the project. You can also reach out via [email](mailto:ahzamimam92@gmail.com) for support.
 
 ## License
 
@@ -142,5 +139,5 @@ This project is licensed under the MIT License - see the [LICENSE](https://opens
 Feel free to reach out to:
 
 - **Name**: Mohammad Oftadeh
-- **Email**: [mr.mohammadoftadeh@gmail.com](mailto:mr.mohammadoftadeh@gmail.com)
-- **GitHub**: [https://github.com/mohammadoftadeh](https://github.com/mohammadoftadeh)
+- **Email**: [ahzamimam92@gmail.com](mailto:ahzamimam92@gmail.com)
+- **GitHub**: [https://github.com/Syed-Ahzam-Imam](https://github.com/Syed-Ahzam-Imam)
